@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Activity Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>GitHub Activity Dashboard</h1>
+
+        <div class="search-box">
+            <input type="text" id="username-input" placeholder="Enter GitHub username..." />
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div class="loading" id="loading">Loading...</div>
+        <div class="error" id="error"></div>
+
+        <div class="dashboard" id="dashboard">
+            <div class="profile-card">
+                <img id="avatar" src="" alt="Avatar" />
+                <div class="profile-info">
+                    <h2 id="profile-name"></h2>
+                    <p id="profile-login"></p>
+                    <p id="profile-bio"></p>
+                    <a id="profile-link" href="#" target="_blank">View on GitHub</a>
+                    <div class="profile-stats">
+                        <span><strong id="followers">0</strong> followers</span>
+                        <span><strong id="following">0</strong> following</span>
+                        <span><strong id="public-repos">0</strong> repos</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="value" id="total-repos">0</div>
+                    <div class="label">Repositories</div>
+                </div>
+                <div class="stat-item">
+                    <div class="value" id="total-stars">0</div>
+                    <div class="label">Total Stars</div>
+                </div>
+                <div class="stat-item">
+                    <div class="value" id="total-forks">0</div>
+                    <div class="label">Total Forks</div>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Top Languages</h3>
+                    <div class="lang-bar" id="lang-bars"></div>
+                </div>
+
+                <div class="card">
+                    <h3>Top Repositories</h3>
+                    <ul class="repo-list" id="top-repos"></ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Recent Activity</h3>
+                <ul class="activity-list" id="activity-list"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
